@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Loja da Muvuca MC</title>
+<meta name="claude:search" content="Loja de VIPs da Muvuca MC, rede brasileira de Minecraft. Mostra os títulos Nobre, Alteza e Majestade, com preços em reais, demonstração animada de cada cosmético e regalia, prévia do nick colorido, comparação, a Jornada grátis, compra por Pix ou cartão e dúvidas. As vendas ainda não estão abertas.">
+<meta name="description" content="Os títulos VIP da Muvuca MC: Nobre, Alteza e Majestade. Cosméticos e vantagens leves de conforto.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Loja da Muvuca MC"><meta property="og:type" content="website"><meta property="og:url" content="https://loja.muvucamc.com.br/">
+<meta property="og:description" content="Os títulos VIP da Muvuca MC: Nobre, Alteza e Majestade."><meta property="og:image" content="https://loja.muvucamc.com.br/trio.webp"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17131F">
+<link rel="icon" href="icone.png">
+<style>
+@font-face{font-family:"Muvuca Blocos";src:url(muvuca-blocos.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Rubik;src:url(rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--noite:#17131F;--creme:#FFF3E6;--amarelo:#FFC21A;--mar:#1FA9A0;--marfundo:#0E5F5A;--azul:#2F7BFF;--roxo:#9A4DFF;--rosa:#FF5FA8;--linha:#E0CBB8;--fraco:#5E5160}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--noite);font:500 17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+h1,h2,.nome{font-family:"Muvuca Blocos",Rubik,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.2}
+h2{font-size:clamp(28px,4.4vw,46px);text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.faixa{padding:clamp(52px,7vw,96px) max(5vw,18px)}
+.faixa>*{max-width:1180px;margin-inline:auto}
+.abre{margin-bottom:34px}.abre p{margin-top:12px;font-size:19px;max-width:60ch;color:var(--fraco)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;background:var(--amarelo);color:var(--noite);border:3px solid var(--noite);border-radius:4px;font:800 17px/1.2 Rubik,sans-serif;text-decoration:none;text-align:center;cursor:pointer;box-shadow:0 5px 0 var(--noite)}
+.bt:hover{background:#FFD24F}.bt:active{transform:translateY(4px);box-shadow:0 1px 0 var(--noite)}
+.bt[disabled]{background:#DCCFC4;color:#54485A;border-color:#8B7D88;box-shadow:none;cursor:not-allowed;transform:none}
+
+.aviso{background:var(--amarelo);text-align:center;padding:9px 18px;font-weight:600;font-size:15.5px;line-height:1.4}
+.topo{position:sticky;top:0;z-index:5;background:var(--noite);color:var(--creme);display:flex;align-items:center;gap:6px 26px;padding:8px max(5vw,18px)}
+.topo a{font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center}.topo a:hover{color:var(--amarelo)}
+.topo a:first-child{margin-right:auto}.topo img{width:190px}
+
+.heroi{position:relative;overflow:hidden;color:#fff;background:var(--mar);isolation:isolate}
+.heroi::before{content:"";position:absolute;inset:-60%;z-index:-2;background:repeating-conic-gradient(from 4deg at 50% 62%,#2FB9B0 0 9deg,#1A9A92 9deg 18deg)}
+.heroi::after{content:"";position:absolute;inset:auto 0 0;height:clamp(54px,9vw,130px);z-index:-1;background:var(--noite);border-top:6px solid #3A3148}
+.heroi div{text-align:center;padding:clamp(34px,4.4vw,60px) 18px 0;position:relative}
+h1{font-size:clamp(42px,8.6vw,104px);color:var(--amarelo);-webkit-text-stroke:.2em var(--noite);paint-order:stroke fill;line-height:1.16}
+.heroi p{font-size:clamp(18px,2vw,22px);font-weight:700;max-width:34ch;margin:10px auto 22px;line-height:1.4;color:var(--noite)}
+.heroi picture{display:block;width:min(1120px,108%,max(640px,112vh));margin:clamp(-120px,-7vw,-20px) auto 0;margin-left:50%;transform:translateX(-50%);pointer-events:none;padding-bottom:clamp(8px,1.6vw,26px)}
+.heroi .bt{position:relative;z-index:1}
+
+.prova{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:end;justify-content:space-between;margin-bottom:30px}
+label{display:block;font-weight:700;margin-bottom:7px}
+input[type=text]{width:min(300px,100%);height:52px;border:3px solid var(--noite);background:#fff;color:var(--noite);border-radius:4px;padding:0 14px;font:700 18px Rubik,sans-serif}
+.tempo{display:flex;border:3px solid var(--noite);border-radius:4px;padding:0;margin:0;background:#fff}
+.tempo label{margin:0;cursor:pointer;position:relative}.tempo input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tempo span{display:flex;align-items:center;min-height:46px;padding:0 18px}.tempo :checked+span{background:var(--noite);color:var(--creme)}.tempo :focus-visible+span{outline:3px solid var(--azul);outline-offset:3px}
+.tempo small{font-size:14px;font-weight:600;margin-left:8px}
+
+.vips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.vip{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;background:#fff;border:4px solid var(--noite);border-radius:6px;overflow:hidden}
+.nobre{--c:var(--azul);--f:#BFD8FF;--t:#7FB0FF}.alteza{--c:var(--roxo);--f:#E2CBFF;--t:#C59BFF}.majestade{--c:var(--rosa);--f:#FFD3E6;--t:#FF8FC2}
+.cena{height:340px;display:grid;place-items:end center;padding:16px 16px 0;background:var(--f);border-bottom:4px solid var(--noite);position:relative;overflow:hidden}
+.cena img{position:relative;z-index:1;max-height:312px;width:auto;margin-bottom:12px}
+.titulo{padding:22px 22px 0}.nome{font-size:27px}.titulo p{color:var(--fraco);margin-top:6px}
+.chat{margin:18px 22px 0;background:var(--noite);color:#fff;border-radius:4px;padding:14px;font-weight:600;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.chat small{display:block;font-size:14px;font-weight:500;color:#B9ADC6}.chat b{font-weight:900;color:var(--t)}
+.nick{font-weight:800;background:var(--g,var(--n));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tons{display:flex;flex-wrap:wrap;gap:0;margin-top:8px}.tons+.tons{margin-top:0}
+.tons button{width:28px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}
+.tons i{width:21px;height:21px;border-radius:3px;background:var(--b);border:2px solid #4A3F5A}.tons [aria-pressed=true] i{border:3px solid #fff;width:25px;height:25px}
+.preco{padding:20px 22px 0}.preco strong{font-size:40px;font-weight:800;line-height:1.1;display:block;font-variant-numeric:tabular-nums}.preco span{color:var(--fraco)}
+.tem{padding:18px 22px 0;list-style:none}.tem li{padding:8px 0 8px 28px;position:relative;line-height:1.42}
+.tem li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;background:var(--c);border:3px solid var(--noite)}
+.tem .antes{padding-left:0;font-weight:800}.tem .antes::before{content:none}
+.vip .bt{margin:20px 22px 27px;align-self:end}
+.tem .gr{padding-left:0}.tem .gr::before{content:none}.gr strong{display:block;margin-bottom:8px}.gr div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.ver{min-height:54px;padding:5px 8px;border:2px solid var(--noite);border-radius:4px;background:var(--f);font:600 14.5px/1.25 Rubik,sans-serif;color:var(--noite);cursor:pointer;text-align:left}.ver b{display:block;font-weight:800;font-size:15.5px}.ver:hover{background:var(--amarelo)}.ver:last-child:nth-child(odd){grid-column:1/-1}
+.tem .ex{background:var(--f);margin:4px 0 10px;padding:12px 14px;border-radius:4px}.ex dl div{display:flex;justify-content:space-between;gap:10px;padding:5px 0}.ex dd{font-weight:800;text-align:right;white-space:nowrap}
+.lk{border:0;background:none;padding:0;font:800 1em/1.45 Rubik,sans-serif;color:inherit;text-align:left;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;cursor:pointer;min-height:28px}.lk:hover{color:#6A21C9}
+.ilus{font-size:15.5px;color:var(--fraco);margin-top:18px!important}
+
+.mostra{background:var(--noite);color:#fff}.mostra .abre p{color:#CFC3DB}
+.abas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.abas button{min-height:60px;border:3px solid var(--c);background:none;color:#fff;border-radius:4px;font:400 clamp(16px,2.4vw,24px)/1.2 "Muvuca Blocos",Rubik,sans-serif;text-transform:uppercase;cursor:pointer;padding:6px}
+.abas [aria-selected=true]{background:var(--c);color:var(--noite)}.alteza[aria-selected=true]{color:#fff}
+.palco{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.pe{grid-column:span 2;background:#241D30;border:3px solid #43384F;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.pe.lg,.pe.md{grid-column:span 3}.rg{grid-column:1/-1;font:400 clamp(24px,3vw,34px)/1.2 "Muvuca Blocos",Rubik,sans-serif;text-transform:uppercase;margin-top:26px}.pe .bt{margin-top:14px;display:flex}
+.rg h3{margin:0;font:inherit;text-transform:inherit}.rg p{font:500 17px/1.5 Rubik,sans-serif;text-transform:none;color:#CFC3DB;margin-top:8px}.eb{display:inline-block;margin-top:12px;font-style:normal;font-weight:800;font-size:15px;background:var(--amarelo);color:var(--noite);padding:3px 10px;border-radius:3px}
+.tem .eb2{margin-top:12px;border-top:1px solid var(--linha);padding-top:14px}.eb2 .lk{font-weight:600;color:var(--fraco);margin:0 14px 4px 0;text-decoration-thickness:1px}
+.pe .fala.it b{font-size:21px;font-weight:800;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}.pe .fala.it{gap:8px}.pe .nk{color:#fff}
+.va{grid-column:span 2;background:#fff;color:var(--noite);border-radius:6px;border-top:8px solid var(--c);padding:18px 20px 22px}.va h4{margin:0;font-size:18px;font-weight:800}.va strong{display:block;font-size:34px;font-weight:900;line-height:1.25;margin:6px 0 0}.va small{font-size:15px;font-weight:600;color:var(--fraco)}.pe+.rg,.va+.rg{margin-top:26px}.va p{font-size:16px;margin-top:10px}
+.pe canvas,.pe .toca{display:block;width:100%;height:290px;background:linear-gradient(#2F6F8F 0 84%,#4FBF57 84% 88%,#7A5236 88%)}
+.pe.lg .toca,.pe .fala{height:190px;background:#17131F;display:grid;place-items:center;align-content:center;gap:14px;padding:18px}
+.pe .fala{justify-items:start;font-weight:600;font-size:16.5px;line-height:1.5}.pe .fala b{color:#fff}.pe .fala span{color:#B9ADC6}.pe .fala i{font-style:normal;color:#FF5A6A}
+.pe>div:last-child{padding:16px 18px 20px}.pe h3{font-size:21px;font-weight:800;line-height:1.25}.pe small{font-size:15px;font-weight:600;color:var(--t)}.pe p{margin-top:6px;font-size:16px;color:#D8CDE6}
+.barras{display:flex;gap:6px;align-items:center;height:56px}.barras i{width:8px;height:14px;background:var(--t)}.tocando .barras i{animation:bate .4s ease-in-out infinite alternate}.barras i:nth-child(3n+1){animation-delay:-.25s!important}.barras i:nth-child(3n){animation-delay:-.12s!important}@keyframes bate{to{height:52px}}
+
+.jornada{background:var(--amarelo)}.jornada .abre p{color:#3F3020;font-weight:600}
+.trilha{list-style:none;padding:0 0 10px;margin:0;display:grid;grid-template-columns:repeat(10,minmax(112px,1fr));overflow-x:auto}
+.trilha li{padding:58px 10px 0 0;position:relative;font-weight:700;font-size:16px;line-height:1.3}
+.trilha li::before{content:"";position:absolute;left:0;right:0;top:20px;height:8px;background:var(--noite)}.trilha li:last-child::before{right:50%}
+.trilha b{position:absolute;left:0;top:0;width:48px;height:48px;display:grid;place-items:center;background:#fff;border:4px solid var(--noite);border-radius:4px;font-weight:900;font-size:18px}
+.jornada .fim{margin-top:22px;font-weight:600;max-width:72ch}
+
+.festa{background:var(--roxo);color:#fff}.festa>div{display:grid;grid-template-columns:5fr 6fr;gap:36px 60px;align-items:center}
+.festa p{font-size:19px;margin-top:14px;max-width:46ch}
+.meses{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:10px 8px;align-items:center;background:var(--noite);border-radius:6px;padding:24px}
+.meses b{padding-right:10px}.meses span{color:#D8CDE6;font-size:15px}
+.meses i{display:flex;gap:6px;flex-wrap:wrap;font-style:normal;min-height:44px;align-items:center}
+.meses u{width:clamp(18px,3vw,30px);aspect-ratio:1;background:var(--p);border-radius:3px;box-shadow:inset 0 -5px 0 #0003}
+.meses p{grid-column:1/-1;font-size:16px;color:#D8CDE6;margin:6px 0 0;max-width:none}
+
+.rola{overflow-x:auto;border:4px solid var(--noite);border-radius:6px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:16.5px}
+th,td{padding:12px 14px;text-align:center}
+thead th{background:var(--noite);color:#fff;font-weight:800;font-size:17px}
+tbody th{text-align:left;font-weight:600}
+tbody tr+tr{border-top:1px solid var(--linha)}
+tbody .g th{background:#F4E2D0;font-weight:800;font-size:18px}
+td{font-variant-numeric:tabular-nums}td.v{font-weight:800}td.x{color:var(--fraco)}
+
+.igual{background:var(--marfundo);color:#fff}.igual>div{display:grid;grid-template-columns:1fr 1fr;gap:30px 60px;align-items:start}
+.igual p{font-size:19px;margin-top:14px;max-width:44ch}
+.nunca{list-style:none;padding:0;display:grid;gap:0}.nunca li{padding:13px 0 13px 40px;border-top:2px solid #ffffff38;font-weight:700;font-size:18px;position:relative}.nunca li:last-child{border-bottom:2px solid #ffffff38}
+.nunca li::before,.nunca li::after{content:"";position:absolute;left:4px;top:24px;width:22px;height:5px;background:var(--amarelo);rotate:45deg}.nunca li::after{rotate:-45deg}
+
+.compra{display:grid;grid-template-columns:6fr 5fr;gap:36px 60px;align-items:start}
+.passos{list-style:none;padding:0;counter-reset:p}.passos li{counter-increment:p;position:relative;padding:0 0 28px 66px}
+.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:44px;height:44px;display:grid;place-items:center;background:var(--mar);border:3px solid var(--noite);border-radius:4px;font-weight:900;font-size:20px;color:var(--noite)}
+.passos li:not(:last-child)::after{content:"";position:absolute;left:20px;top:44px;bottom:0;width:4px;background:var(--noite)}
+.passos strong{display:block;font-size:20px;font-weight:800;line-height:1.3}
+.pedido{background:#fff;border:4px solid var(--noite);border-radius:6px;padding:24px}
+.pedido h3{font-size:22px;font-weight:800;margin-bottom:14px}
+.escolhe{border:0;padding:0;margin:0 0 6px;display:grid;gap:8px}.escolhe label{margin:0;display:flex;align-items:center;gap:12px;min-height:50px;padding:6px 14px;border:3px solid var(--linha);border-radius:4px;cursor:pointer}
+.escolhe label:has(:checked){border-color:var(--noite);background:#FFF0C4}.escolhe input{width:20px;height:20px;accent-color:var(--noite)}.escolhe b{margin-left:auto;font-weight:800;font-variant-numeric:tabular-nums}
+.pedido dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--linha)}.pedido dd{font-weight:700;text-align:right;overflow-wrap:anywhere}
+.pedido .total{border:0;align-items:baseline}.pedido .total dd{font-size:32px;font-weight:800}
+.pedido .bt{width:100%;margin-top:14px}.pedido input[type=text]{width:100%;margin-bottom:8px}.certo{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:16px;line-height:1.4;padding:6px 0;margin:4px 0 0;cursor:pointer}.certo input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--noite)}.pedido #perro{color:#B3122B;font-weight:700}.pedido #perro:empty{display:none}.pedido .volta{background:#FFF0C4;color:var(--noite);border:2px solid var(--noite);border-radius:4px;padding:12px 14px;margin:0 0 16px;font-weight:600}.pedido p{font-size:15.5px;color:var(--fraco);margin-top:12px}
+
+details{border-top:2px solid var(--noite)}details:last-child{border-bottom:2px solid var(--noite)}
+summary{cursor:pointer;list-style:none;padding:17px 44px 17px 0;font-weight:800;font-size:19px;line-height:1.35;position:relative}summary::-webkit-details-marker{display:none}
+summary::before,summary::after{content:"";position:absolute;right:6px;top:27px;width:20px;height:4px;background:var(--noite)}summary::after{rotate:90deg}[open] summary::after{rotate:0deg}
+details p{padding:0 44px 22px 0;max-width:68ch}
+
+footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;font-size:16px}footer>*{max-width:1180px;margin:0 auto 14px}footer img{width:200px;margin-bottom:22px}footer a{color:#fff;font-weight:700}
+
+@media (max-width:980px){
+ .palco{grid-template-columns:repeat(2,minmax(0,1fr))}.pe,.pe.lg,.pe.md{grid-column:span 1}.pe:first-child{grid-column:span 2}.va{grid-column:1/-1}
+ .vips{grid-template-columns:minmax(0,1fr);max-width:560px;margin-inline:auto}.vip{display:block}.tons button{width:36px}.tons i{width:26px;height:26px}.tons [aria-pressed=true] i{width:30px;height:30px}.vip .bt{display:flex;width:calc(100% - 44px)}
+ .festa>div,.igual>div,.compra{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:620px){
+ .palco{grid-template-columns:minmax(0,1fr)}.pe,.pe.lg,.pe.md,.pe:first-child{grid-column:auto}.pe canvas{height:250px}.pe.lg .toca,.pe .fala{height:160px}.abas{gap:6px}.abas button{font-size:14px;padding:4px 2px}
+ body{font-size:16.5px}.topo{gap:4px 16px;font-size:15.5px}.topo img{width:128px}.topo .so{display:none}
+ .heroi picture{width:128%;margin-top:-26px}.cena{height:310px}.cena img{max-height:284px}
+ .prova{display:grid}.prova input[type=text]{width:100%}.tempo span{padding:0 12px;justify-content:center}.tempo label{flex:1}
+ .meses{padding:18px 14px}.pedido{padding:18px}
+ table{font-size:15px;min-width:590px}th,td{padding:11px 9px}tbody tr:not(.g) th,thead th:first-child{position:sticky;left:0;width:142px;background:#fff;box-shadow:1px 0 0 var(--linha)}thead th:first-child{background:var(--noite)}
+}
+@media (max-width:360px){.topo img{width:104px}}
+@media (prefers-reduced-motion:no-preference){.heroi img{animation:pula 1.1s cubic-bezier(.2,1.3,.5,1) both}@keyframes pula{from{transform:translateX(-22%) rotate(-2deg)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tocando .barras i{animation:none}}
+</style>
+</head>
+<body>
+<p class="aviso" id="aviso">Prévia da loja. As vendas ainda não abriram, e nada pode ser comprado aqui por enquanto.</p>
+<header class="topo">
+ <a href="#inicio" aria-label="Muvuca MC, início"><img src="logo.webp" alt="Muvuca MC" width="480" height="88"></a>
+ <a href="#vips">Títulos</a><a href="#pecas" class="so">Cosméticos</a><a href="#comparar" class="so">Comparar</a><a href="#duvidas">Dúvidas</a><a href="https://discord.gg/D8ecHguDNp" class="so">Discord</a>
+</header>
+<main>
+<section class="heroi" id="inicio"><div>
+ <h1>Vira majestade</h1>
+ <p>Título no nick, 15 cosméticos e mais conforto no jogo. Na luta, todo mundo é igual.</p>
+ <a class="bt" href="#vips">Ver os títulos</a>
+</div>
+<picture><source media="(max-width:620px)" srcset="trio-celular.webp"><img src="trio.webp" width="1800" height="1117" alt="Trio elétrico de blocos com caixas de som, a galera da Muvuca dançando em cima e em volta"></picture>
+</section>
+
+<section class="faixa" id="vips">
+ <div class="abre"><h2>Escolha seu título</h2><p>Escreva seu nick para ver como ele fica em cada um. Toque nas cores para trocar.</p></div>
+ <div class="prova">
+  <div><label for="nick">Seu nick</label><input type="text" id="nick" maxlength="17" placeholder="SeuNick" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+  <fieldset class="tempo" aria-label="Duração do VIP"><label><input type="radio" name="dias" id="d30" value="30" checked><span>30 dias</span></label><label><input type="radio" name="dias" id="d90" value="90"><span>90 dias <small>até 16% a menos</small></span></label></fieldset>
+ </div>
+ <div class="vips" id="lista"></div>
+ <p class="ilus">As cenas dos títulos são ilustração: coroa, trono e roupa não são itens do jogo. O que você recebe está escrito em cada um.</p>
+</section>
+
+<section class="faixa mostra" id="pecas">
+ <div class="abre"><h2>Veja tudo o que vem</h2><p>São 5 cosméticos em cada título, mais as vantagens leves. O maior leva também tudo dos menores. Aqui é uma demonstração: no jogo, o desenho é feito com partículas e blocos do Minecraft.</p></div>
+ <div class="abas" role="tablist" aria-label="Título" id="abas"></div>
+ <div class="palco" id="palco" role="tabpanel"></div>
+</section>
+
+<section class="faixa festa"><div>
+ <div><h2>O VIP acaba, a peça fica</h2><p>Todo VIP escolhe peças para guardar. Elas são suas mesmo sem VIP e em qualquer temporada.</p></div>
+ <div class="meses" id="meses"></div>
+</div></section>
+
+<section class="faixa jornada" id="jornada">
+ <div class="abre"><h2>O passe é grátis</h2><p>O passe de batalha da Muvuca se chama Jornada. São 50 níveis por temporada, com os mesmos prêmios para quem tem VIP e para quem não tem.</p></div>
+ <ol class="trilha" id="trilha" tabindex="0" aria-label="Prêmios especiais da Jornada, por nível"></ol>
+ <p class="fim">Você sobe jogando, com missões, eventos e abates. Nos outros níveis, o prêmio é em moedas do jogo. VIP não dá XP, não pula nível e não libera prêmio a mais.</p>
+</section>
+
+<section class="faixa" id="comparar">
+ <div class="abre"><h2>Lado a lado</h2><p>O que muda entre os títulos, e o que não muda para ninguém.</p></div>
+ <div class="rola" tabindex="0" role="group" aria-label="Tabela de comparação"><table><thead><tr><th scope="col">Benefício</th><th scope="col">Sem VIP</th><th scope="col">Nobre</th><th scope="col">Alteza</th><th scope="col">Majestade</th></tr></thead><tbody id="tabela"></tbody></table></div>
+</section>
+
+<section class="faixa igual"><div>
+ <div><h2>Aqui não se compra</h2><p>O VIP dá conforto, não força. Na hora da briga, todo mundo entra igual. Isto não está à venda por dinheiro real, em nenhum VIP.</p></div>
+ <ul class="nunca"><li>Corações e saída do Limbo</li><li>Itens, kits e moedas do jogo</li><li>Casa extra, desconto e teleporte mais rápido</li><li>Níveis, XP e prêmios da Jornada</li><li>Caixa, chave ou qualquer sorteio</li><li>Perdão de punição</li></ul>
+</div></section>
+
+<section class="faixa" id="comprar">
+ <div class="abre"><h2>Como vai funcionar</h2><p>Quando as vendas abrirem, dá para comprar aqui ou dentro do jogo.</p></div>
+ <div class="compra">
+  <ol class="passos">
+   <li><strong>Entre no servidor uma vez</strong>O VIP só chega para um nick que já jogou na Muvuca.</li>
+   <li><strong>Escolha o título e confira o nick</strong>O preço que aparece é o preço final.</li>
+   <li><strong>Pague com Pix ou cartão</strong>O pagamento é na página do Mercado Pago. A Muvuca não vê os dados do seu cartão. No jogo, use /vip e pague por Pix.</li>
+   <li><strong>Receba no jogo</strong>O VIP entra sozinho quando o pagamento é aprovado. Suas compras ficam em /vip.</li>
+  </ol>
+  <form class="pedido" id="pedido">
+   <h3>Seu pedido</h3>
+   <p class="volta" id="volta" role="status" hidden></p>
+   <fieldset class="escolhe" id="escolhe" aria-label="Título escolhido"></fieldset>
+   <label for="nick2">Nick que vai receber</label><input type="text" id="nick2" maxlength="17" placeholder="SeuNick" autocomplete="off" autocapitalize="off" spellcheck="false">
+   <dl><div><dt>Duração</dt><dd id="pdias"></dd></div><div class="total"><dt>Total</dt><dd id="ptotal" aria-live="polite"></dd></div></dl>
+   <label class="certo"><input type="checkbox" id="certo"><span>Conferi o nick e já entrei no servidor com ele.</span></label>
+   <button class="bt" id="pagar" disabled>As vendas ainda não abriram</button>
+   <p id="perro" role="alert"></p>
+   <p id="pnota">Nada é cobrado, enviado ou guardado aqui por enquanto.</p>
+  </form>
+ </div>
+</section>
+
+<section class="faixa" id="duvidas" style="padding-top:0"><div class="abre"><h2>Dúvidas</h2></div><div id="perguntas"></div></section>
+</main>
+<footer>
+ <img src="logo.webp" alt="Muvuca MC" width="480" height="88">
+ <p>Ficou com dúvida? <a href="https://discord.gg/D8ecHguDNp">Fale com a gente no Discord</a>. O nome do responsável, o e-mail de contato, os termos de compra e a política de privacidade serão publicados aqui antes da abertura das vendas.</p>
+ <p>Muvuca MC não é um produto oficial do Minecraft. Não é aprovado pela Mojang ou pela Microsoft, nem associado a elas.</p>
+</footer>
+<script src="dados.js"></script>
+<script src="pecas.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i), V = LOJA.vips, reais = n => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+let indo = false; const ir = u => { location.href = u; };
+const est = { dias: 30, vip: "alteza", nick: "", aba: "nobre" }, cor = { nobre: "Azul", alteza: "Uva", majestade: ["Laranja", "Rosa"] };
+const grad = a => `linear-gradient(90deg,${a[0]},${a[1]})`;
+const tons = (v, lista, qual) => `<div class="tons" role="group" aria-label="${qual === 1 ? "Segunda cor" : "Cor"} do nick">` + Object.entries(lista).map(([n, c]) => `<button type="button" data-v="${v}" data-q="${qual}" data-n="${n}" title="${n}" aria-label="${n}"><i style="--b:${Array.isArray(c) ? grad(c) : c}"></i></button>`).join("") + "</div>";
+
+$("lista").innerHTML = V.map(v => `<article class="vip ${v.id}" aria-labelledby="n-${v.id}">
+ <div class="cena"><img src="${v.arte}" alt=""></div>
+ <div class="titulo"><h3 class="nome" id="n-${v.id}">${v.nome}</h3><p>${v.frase}</p></div>
+ <div class="chat"><b>${v.nome.toUpperCase()}</b> <span class="nick"></span><small>Na lista de jogadores</small>${v.cores === "lisa" ? tons(v.id, LOJA.lisas, 0) : v.cores === "degrade" ? tons(v.id, LOJA.degrades, 0) : tons(v.id, LOJA.livres, 0)}<small>${v.cores === "duas" ? "Toque em duas cores" : "Toque para trocar"}</small></div>
+ <p class="preco"><strong data-preco="${v.id}"></strong><span data-por="${v.id}"></span></p>
+ <ul class="tem">${v.antes ? `<li class="antes">${v.antes}</li>` : ""}<li class="gr ex"><strong>Vantagens leves no jogo:</strong><dl>${v.extras.map(([n, g]) => `<div><dt>${n}</dt><dd>${g}</dd></div>`).join("")}</dl></li><li class="gr"><strong>5 cosméticos. Toque para ver:</strong><div>${v.pecas.filter(p => !LOJA.breve.includes(p[0])).map(([tp, id, n]) => `<button class="ver" type="button" data-ver="${v.id}" data-peca="${id}"><b>${n}</b><span>${LOJA.curtos[tp]}</span></button>`).join("")}</div></li>${v.tem.map(t => `<li>${t}</li>`).join("")}<li class="gr eb2"><strong>Em breve, ainda não vem:</strong>${[...v.pecas.filter(p => LOJA.breve.includes(p[0])), ...v.regalias].map(p => `<button class="lk" type="button" data-ver="${v.id}" data-peca="${p[1]}">${p[2]}</button>`).join("")}</li></ul>
+ <button class="bt" type="button" data-vai="${v.id}">Quero ser ${v.nome}</button></article>`).join("");
+
+const pecas = (n, p) => `<i role="img" aria-label="${n} ${n === 1 ? "peça" : "peças"}">` + `<u style="--p:${p}"></u>`.repeat(n) + "</i>";
+$("meses").innerHTML = "<b></b><span>30 dias</span><span>60 dias</span><span>90 dias</span>" + V.map((v, i) => `<b>${v.nome}</b>` + [1, 2, 3].map(n => pecas(n * v.guarda, ["#7FB0FF", "#C59BFF", "#FF8FC2"][i])).join("")).join("") + "<p>Peças que já são suas. São 5 para escolher no Nobre, 10 na Alteza e 15 na Majestade.</p>";
+$("tabela").innerHTML = LOJA.comparar.map(l => l.length === 1 ? `<tr class="g"><th colspan="5" scope="colgroup">${l[0]}</th></tr>` : `<tr><th scope="row">${l[0]}</th>` + l.slice(1).map(c => `<td class="${/^(Não|0)$/.test(c) ? "x" : c === l[1] ? "" : "v"}">${c}</td>`).join("") + "</tr>").join("");
+$("perguntas").innerHTML = LOJA.duvidas.map(([p, r]) => `<details><summary>${p}</summary><p>${r}</p></details>`).join("");
+$("escolhe").innerHTML = V.map(v => `<label><input type="radio" name="vip" id="v-${v.id}" value="${v.id}">${v.nome}<b data-preco="${v.id}"></b></label>`).join("");
+
+$("trilha").innerHTML = LOJA.jornada.map(([n, x]) => `<li><b>${n}</b>${x}</li>`).join("");
+$("abas").innerHTML = V.map(v => `<button type="button" role="tab" id="aba-${v.id}" class="${v.id}" data-aba="${v.id}" aria-controls="palco">${v.nome}</button>`).join("");
+
+/* demonstrações: só anima o que está na tela */
+const boneco = n => { const i = new Image(); i.src = n; return i; }, EU = boneco("boneco-eu.webp"), RIVAL = boneco("boneco-rival.webp"), palcos = new Map();
+const olho = new IntersectionObserver(l => l.forEach(x => { const d = palcos.get(x.target); if (d) x.isIntersecting ? d.toca() : d.para(); }), { threshold: .15 });
+function abrir(id) {
+  est.aba = id; palcos.forEach((d, c) => { d.para(); olho.unobserve(c); }); palcos.clear();
+  const v = V.find(x => x.id === id);
+  document.querySelectorAll("#abas button").forEach(b => { b.setAttribute("aria-selected", b.dataset.aba === id); b.tabIndex = b.dataset.aba === id ? 0 : -1; });
+  $("palco").setAttribute("aria-labelledby", "aba-" + id);
+  const selo = `<em class="eb">Em breve</em>`, cartao = ([tp, k, n, x]) => {
+    const cena = tp === "som" ? `<div class="toca"><div class="barras" aria-hidden="true">${"<i></i>".repeat(13)}</div><button class="bt" type="button" data-som="${k}">Ouvir ${n}</button></div>`
+      : tp === "frase" ? `<div class="fala" data-frase="${x}"></div>` : `<canvas data-fig="${k}" role="img" aria-label="${x}"></canvas>`;
+    const sobre = tp === "som" ? x + " Som aproximado: no jogo, são os do Minecraft." : tp === "frase" ? "O que aparece no chat de todos quando você vence." : x;
+    return `<article class="pe ${v.id} ${tp === "som" || tp === "frase" ? "lg" : tp === "aura" || tp === "viagem" ? "md" : ""}" id="peca-${k}">${cena}<div><small>${LOJA.tipos[tp]}</small><h3>${n}</h3><p>${sobre}</p>${LOJA.breve.includes(tp) ? selo : ""}</div></article>`;
+  };
+  const regalias = v.regalias.map(([tp, k, n, x, y]) => `<article class="pe md ${tp === "cena" ? "" : "lg"} ${v.id}" id="peca-${k}">${tp === "cena" ? `<canvas data-fig="${k}" role="img" aria-label="${x}"></canvas>` : tp === "fala" ? `<div class="fala" data-frase="${y}" ${k === "arauto" ? "data-sem" : ""}></div>` : tp === "item" ? `<div class="fala it">${["Faca de Pão", "Quebra-Galho", "Não Mexe"].map((q, i) => { const c = Object.values(LOJA[y])[i * 2]; return `<b style="--g:${grad(Array.isArray(c) ? c : [c, c])}">${q}</b>`; }).join("")}</div>` : `<div class="fala it">${["", " II", " VI"].map((q, i) => `<div><b style="--g:${grad(["#7FB0FF", "#7FB0FF"])}">NOBRE${q}</b> <span class="nk"></span> <span>${["no 1º mês", "com 2 meses", "com 6 meses"][i]}</span></div>`).join("")}</div>`}<div><h3>${n}</h3><p>${x}</p>${selo}${k === "bandeira" ? `<button class="bt" type="button" data-pano>Ver outro estandarte</button>` : ""}</div></article>`).join("");
+  $("palco").innerHTML = v.pecas.filter(p => !LOJA.breve.includes(p[0])).map(cartao).join("") + `<h3 class="rg" id="vant">Vantagens leves</h3>` + v.extras.map(([n, g, sem, x]) => `<article class="va ${v.id}"><h4>${n}</h4><strong>${g}</strong><small>${sem}</small><p>${x}</p></article>`).join("") + `<div class="rg"><h3>Em breve</h3><p>Isto ainda não existe no jogo. Compre pelo que já vem acima.</p></div>` + v.pecas.filter(p => LOJA.breve.includes(p[0])).map(cartao).join("") + regalias;
+  $("palco").querySelectorAll("canvas").forEach(c => { palcos.set(c, PECAS.liga(c, c.dataset.fig, PECAS.FIGURAS[c.dataset.fig].tipo === "abate" ? RIVAL : EU, RIVAL)); olho.observe(c); });
+  frases();
+}
+function frases() {
+  document.querySelectorAll(".nk").forEach(e => e.textContent = est.nick || "SeuNick"); PECAS.nick(est.nick || "SeuNick");
+  document.querySelectorAll(".fala[data-frase]").forEach(e => {
+    e.textContent = ""; const i = document.createElement("i"), l = document.createElement("div"); i.textContent = "❤ "; if (!("sem" in e.dataset)) l.append(i);
+    e.dataset.frase.split(/(\{a\}|\{v\})/).filter(Boolean).forEach(p => { const x = document.createElement(p[0] === "{" ? "b" : "span"); x.textContent = p === "{a}" ? est.nick || "SeuNick" : p === "{v}" ? "Rival" : p; l.append(x); }); e.append(l);
+  });
+}
+$("abas").addEventListener("click", e => { const b = e.target.closest("button"); if (b) abrir(b.dataset.aba); });
+$("abas").addEventListener("keydown", e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; e.preventDefault(); const n = V[(V.findIndex(x => x.id === est.aba) + d + V.length) % V.length].id; abrir(n); $("aba-" + n).focus(); });
+$("palco").addEventListener("click", e => { if (e.target.closest("[data-pano]")) PECAS.outroPano(); const b = e.target.closest("[data-som]"); if (!b) return; PECAS.som(b.dataset.som); const c = b.closest(".toca"); c.classList.add("tocando"); setTimeout(() => c.classList.remove("tocando"), 1700); });
+
+function pinta() {
+  const nick = est.nick || "SeuNick", v = V.find(x => x.id === est.vip);
+  document.querySelectorAll(".nick").forEach(e => e.textContent = nick);
+  document.querySelector(".nobre .nick").style.setProperty("--g", grad([LOJA.lisas[cor.nobre], LOJA.lisas[cor.nobre]]));
+  document.querySelector(".alteza .nick").style.setProperty("--g", grad(LOJA.degrades[cor.alteza]));
+  document.querySelector(".majestade .nick").style.setProperty("--g", grad(cor.majestade.map(n => LOJA.livres[n])));
+  document.querySelectorAll(".tons button").forEach(b => b.setAttribute("aria-pressed", (b.dataset.v === "majestade" ? cor.majestade.includes(b.dataset.n) : cor[b.dataset.v] === b.dataset.n)));
+  V.forEach(x => {
+    document.querySelectorAll(`[data-preco="${x.id}"]`).forEach(e => e.textContent = reais(x.preco[est.dias]));
+    document.querySelector(`[data-por="${x.id}"]`).textContent = est.dias === 30 ? "por 30 dias, sem renovação automática" : `por 90 dias, ${reais(x.preco[90] / 3)} a cada 30`;
+  });
+  frases(); $("v-" + est.vip).checked = true;
+  $("pdias").textContent = est.dias + " dias"; $("ptotal").textContent = reais(v.preco[est.dias]);
+  $("aviso").hidden = LOJA.vendaAberta;
+  $("pnota").textContent = !LOJA.vendaAberta ? "Nada é cobrado, enviado ou guardado aqui por enquanto." : LOJA.checkout ? "Você vai para a página do Mercado Pago. Prefere pagar no jogo? Use /vip." : "Cole o comando no chat do jogo e pague o Pix por lá.";
+  if (!indo) { $("pagar").disabled = !LOJA.vendaAberta; $("pagar").textContent = !LOJA.vendaAberta ? "As vendas ainda não abriram" : LOJA.checkout ? "Pagar com Mercado Pago" : "Copiar /vip"; }
+}
+const limpa = t => t.replace(/[^A-Za-z0-9_.]/g, "").replace(/(?!^)\./g, "");
+["nick", "nick2"].forEach((i, k, l) => $(i).addEventListener("input", e => { est.nick = e.target.value = limpa(e.target.value); $(l[1 - k]).value = est.nick; $("certo").checked = false; $("perro").textContent = ""; pinta(); }));
+document.querySelectorAll("[name=dias]").forEach(r => r.addEventListener("change", () => { est.dias = +r.value; pinta(); }));
+$("escolhe").addEventListener("change", e => { est.vip = e.target.value; pinta(); });
+$("lista").addEventListener("click", e => {
+  const t = e.target.closest(".tons button"), b = e.target.closest("[data-vai]"), r = e.target.closest("[data-ver]");
+  if (r) { abrir(r.dataset.ver); $("peca-" + r.dataset.peca).scrollIntoView({ block: "center" }); }
+  if (t) { if (t.dataset.v === "majestade") { if (!cor.majestade.includes(t.dataset.n)) cor.majestade = [cor.majestade[1], t.dataset.n]; } else cor[t.dataset.v] = t.dataset.n; pinta(); }
+  if (b) { est.vip = b.dataset.vai; pinta(); $("comprar").scrollIntoView(); $("v-" + est.vip).focus({ preventScroll: true }); }
+});
+$("pedido").addEventListener("submit", e => { e.preventDefault(); if (!LOJA.vendaAberta || indo) return;
+  if (!LOJA.checkout) { navigator.clipboard.writeText("/vip").then(() => $("pagar").textContent = "Copiado. Cole no chat do jogo"); return; }
+  const erro = t => { $("perro").textContent = t; };
+  if (!/^\.?[A-Za-z0-9_]{3,16}$/.test(est.nick)) { erro("Escreva o nick que você usa no servidor, com 3 a 16 letras."); $("nick2").focus(); return; }
+  if (!$("certo").checked) { erro("Confira o nick e marque a caixa."); $("certo").focus(); return; }
+  erro(""); indo = true; $("pagar").disabled = true; $("pagar").textContent = "Abrindo o Mercado Pago";
+  fetch(LOJA.checkout, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ nick: est.nick, vip: est.vip, dias: est.dias }) })
+    .then(r => r.json()).then(j => { if (/^https:\/\/([\w-]+\.)*mercadopago\.com(\.br)?\//.test(j.url)) ir(j.url); else throw j; })
+    .catch(j => { indo = false; pinta(); erro(j?.erro === "fechada" ? "As vendas estão fechadas agora. Nada foi cobrado." : j?.erro === "calma" ? "Muitas tentativas. Espere um minuto. Nada foi cobrado." : "Não consegui abrir o pagamento. Nada foi cobrado. Tente de novo ou use /vip no jogo."); }); });
+est.dias = +document.querySelector("[name=dias]:checked").value; est.nick = limpa($("nick").value || new URLSearchParams(location.search).get("nick") || "").slice(0, 17); $("nick").value = $("nick2").value = est.nick;
+const volta = { ok: "Pagamento recebido pelo Mercado Pago. O VIP chega no jogo em alguns minutos. Confira em /vip.", pendente: "O pagamento ainda não foi confirmado. Se você já pagou, o VIP chega sozinho quando ele for aprovado.", erro: "O pagamento não foi concluído. Você pode tentar de novo." }[new URLSearchParams(location.search).get("compra")];
+if (volta) { $("volta").textContent = volta; $("volta").hidden = false; } abrir("nobre"); pinta();
+}
+</script>
+</body>
+</html>
