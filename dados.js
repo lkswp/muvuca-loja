@@ -14,14 +14,14 @@ const LOJA = {
         ["rastro", "fitas", "Fitas", "Duas fitas azuis ondulam no chão atrás de você."],
         ["entrada", "estandartes", "Estandartes", "Dois estandartes azuis sobem, um de cada lado."],
         ["aura", "vagalumes", "Vaga-lumes", "Pontinhos azuis e dourados flutuam em volta de você na cidade."],
-        ["viagem", "selo", "Selo", "Um selo azul gira no chão da cidade, e você aparece no meio dele."],
+        ["viagem", "selo", "Selo", "Quando você chega à cidade, um selo azul gira no chão em volta de você."],
         ["som", "taca", "Taça", "Um brinde: duas taças batendo."],
         ["frase", "audiencia", "Audiência", "{a} recebeu {v} em audiência. Durou pouco"]
       ],
       regalias: [
         ["cena", "placa", "Placa na sua casa", "A moradia que você aluga na cidade ganha uma placa com seu título e seu nick."],
-        ["cena", "sentar", "Sentar na cidade", "Sente em escada, banco ou degrau da cidade para conversar com a galera."],
-        ["item", "itens", "Itens com nome colorido", "Na bigorna, o nome do item sai em uma das 6 cores do Nobre. Só o nome muda: a força e o custo são os de sempre.", "lisas"],
+        ["cena", "sentar", "Sentar na cidade", "Clique em um degrau da cidade, ou use /sentar, para conversar com a galera."],
+        ["item", "itens", "Itens com nome colorido", "Na bigorna, o nome do item sai na mesma cor que você escolheu para o nick. Só o nome muda: a força e o custo são os de sempre.", "lisas"],
         ["tempo", "corte", "Tempo de corte", "Um número ao lado do título conta seus meses de VIP. Se você parar, ele não zera."]
       ],
       extras: [
@@ -37,13 +37,13 @@ const LOJA = {
         ["rastro", "ametistas", "Ametistas", "Cristais roxos brotam onde você pisou."],
         ["entrada", "baile", "Baile", "Luzes roxas dançam em volta de você, em roda."],
         ["aura", "orbita", "Órbita", "Três cristais giram devagar em volta de você na cidade."],
-        ["viagem", "espelho", "Espelho", "Um espelho de luz se abre na cidade, e você sai de dentro dele."],
+        ["viagem", "espelho", "Espelho", "Quando você chega à cidade, um espelho de luz se abre atrás de você."],
         ["som", "valsa", "Valsa", "Três notas de salão de festa."],
         ["frase", "etiqueta", "Etiqueta", "{v} esqueceu as boas maneiras. {a} ensinou com Espada de Netherita"]
       ],
       regalias: [
-        ["cena", "bandeira", "Estandarte próprio", "Você monta o seu, com duas cores e um símbolo. Ele fica na frente da sua moradia e no seu perfil."],
-        ["item", "itensg", "Itens com nome em degradê", "Na bigorna, o nome do item sai em um dos 8 degradês. Só o nome muda: a força e o custo são os de sempre.", "degrades"]
+        ["cena", "bandeira", "Estandarte próprio", "Você monta o seu, com duas cores e um símbolo. Ele fica acima da placa da sua moradia e no seu perfil."],
+        ["item", "itensg", "Itens com nome em degradê", "Na bigorna, o nome do item sai no mesmo degradê do seu nick. Só o nome muda: a força e o custo são os de sempre.", "degrades"]
       ],
       extras: [
         ["Anúncios no mercado", "12", "Sem VIP: 7", "Mais itens à venda ao mesmo tempo. A taxa é a mesma."],
@@ -58,15 +58,15 @@ const LOJA = {
         ["rastro", "tapete", "Tapete Real", "Um tapete rosa com borda dourada se estende atrás de você."],
         ["entrada", "cortejo", "Cortejo", "Um arco dourado se abre por cima, com pétalas caindo."],
         ["aura", "resplendor", "Resplendor", "Raios dourados giram atrás de você na cidade."],
-        ["viagem", "carruagem", "Carruagem", "Uma carruagem dourada chega à cidade e deixa você na porta."],
+        ["viagem", "carruagem", "Carruagem", "Quando você chega à cidade, uma carruagem dourada aparece ao seu lado."],
         ["som", "salva", "Salva Real", "Três tiros de canhão, ao longe."],
         ["frase", "decreto", "Decreto", "Por decreto de {a}, {v} está fora da corte"]
       ],
       regalias: [
         ["cena", "festa", "Festa Real", "Uma vez por dia, você solta 30 segundos de fogos sobre a praça, nas suas cores. Todo mundo que está na cidade vê."],
-        ["cena", "mural", "Mural da Corte", "Seu nome fica no mural da praça enquanto você for Majestade."],
-        ["fala", "arauto", "Arauto", "Quem está na cidade recebe o aviso de que você entrou. Dá para desligar.", "O arauto anuncia: Majestade {a} chegou à cidade!"],
-        ["fala", "sua", "Frase só sua", "A cada 30 dias, você escreve uma frase de abate que só você usa. A equipe lê antes de liberar.", "{a} mandou lembranças para {v}, com carinho"]
+        ["cena", "mural", "Mural da Corte", "Seu nome entra no mural da praça enquanto você for Majestade. Ele mostra 10 nomes e quantos mais são."],
+        ["fala", "arauto", "Arauto", "Quando você entra no servidor já dentro da cidade, quem está nela recebe o aviso. Dá para desligar.", "O arauto anuncia: Majestade {a} chegou à cidade!"],
+        ["fala", "sua", "Frase só sua", "A cada 30 dias, você escreve uma frase de abate, de 3 a 48 letras, que fica entre os dois nicks. A equipe lê antes de liberar.", "{a} mandou lembranças para {v}"]
       ],
       extras: [
         ["Voar na cidade", "/voar", "Sem VIP: a pé", "Só dentro da cidade, onde ninguém luta. Saiu dela, o voo acaba. Não liga em combate."],
@@ -111,7 +111,7 @@ const LOJA = {
     ["Aura, só na cidade", "Não", "Vaga-lumes", "+ Órbita", "+ Resplendor"],
     ["Chegada de viagem, só na cidade", "Não", "Selo", "+ Espelho", "+ Carruagem"],
     ["Placa na casa, sentar e tempo de corte", "Não", "Sim", "Sim", "Sim"],
-    ["Nome colorido nos itens", "Não", "6 cores", "8 degradês", "Suas 2 cores"],
+    ["Nome dos itens na cor do nick", "Não", "Sim", "Sim", "Sim"],
     ["Estandarte próprio", "Não", "Não", "Sim", "Sim"],
     ["Festa Real, Mural, Arauto e frase própria", "Não", "Não", "Não", "Sim"],
     ["Discord: cargo, canal e voto", "Não", "Sim", "Sim", "Sim"]
