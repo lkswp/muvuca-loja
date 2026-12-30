@@ -27,7 +27,8 @@ const LOJA = {
       extras: [
         ["Fila do servidor", "Na frente", "Sem VIP: por ordem de chegada", "Servidor cheio? A cada 2 VIPs que entram, entra 1 pessoa sem VIP."],
         ["Anúncios no mercado", "10", "Sem VIP: 7", "Mais itens à venda ao mesmo tempo. A taxa é a mesma."],
-        ["Bancada", "/bancada", "Sem VIP: precisa da bancada", "Abre a mesa de trabalho em qualquer lugar. Não abre em combate."]
+        ["Bancada", "/bancada", "Sem VIP: precisa da bancada", "Abre a mesa de trabalho em qualquer lugar. Não abre em combate."],
+        ["Voltar onde morreu", "5 por dia", "Sem VIP: a pé", "Use /back. Leva ao lugar da sua última morte, uma vez por morte. Não vale se quem matou foi um jogador, em combate nem em eventos."]
       ],
       tem: ["Nick colorido, com 6 cores", "1 peça sua para sempre a cada 30 dias"] },
     { id: "alteza", nome: "Alteza", arte: "vip-alteza.webp", frase: "Para quem chega e a sala inteira olha.",
@@ -48,7 +49,8 @@ const LOJA = {
       extras: [
         ["Anúncios no mercado", "12", "Sem VIP: 7", "Mais itens à venda ao mesmo tempo. A taxa é a mesma."],
         ["Trocar missão", "1 por dia", "Sem VIP: não troca", "Não gostou de uma missão do dia? Se ainda não começou, troque por outra. O prêmio nunca aumenta e pode ser menor."],
-        ["Baús na moradia", "3", "Sem VIP: 2", "Um baú a mais na casa que você aluga na cidade. O aluguel é o mesmo."]
+        ["Baús na moradia", "3", "Sem VIP: 2", "Um baú a mais na casa que você aluga na cidade. O aluguel é o mesmo."],
+        ["Voltar onde morreu", "10 por dia", "Sem VIP: a pé", "Use /back. Leva ao lugar da sua última morte, uma vez por morte. Não vale se quem matou foi um jogador, em combate nem em eventos."]
       ],
       tem: ["Nick em degradê na lista de jogadores, com 8 combinações. No chat, aparece a primeira cor", "2 peças suas para sempre a cada 30 dias"] },
     { id: "majestade", nome: "Majestade", arte: "vip-majestade.webp", frase: "O topo da corte. Todo mundo sabe quem chegou.",
@@ -71,7 +73,8 @@ const LOJA = {
       extras: [
         ["Voar na cidade", "/voar", "Sem VIP: a pé", "Só dentro da cidade, onde ninguém luta. Saiu dela, o voo acaba. Não liga em combate."],
         ["Anúncios no mercado", "15", "Sem VIP: 7", "Mais itens à venda ao mesmo tempo. A taxa é a mesma."],
-        ["Baús na moradia", "4", "Sem VIP: 2", "Dois baús a mais na casa que você aluga na cidade. O aluguel é o mesmo."]
+        ["Baús na moradia", "4", "Sem VIP: 2", "Dois baús a mais na casa que você aluga na cidade. O aluguel é o mesmo."],
+        ["Voltar onde morreu", "15 por dia", "Sem VIP: a pé", "Use /back. Leva ao lugar da sua última morte, uma vez por morte. Não vale se quem matou foi um jogador, em combate nem em eventos."]
       ],
       tem: ["Degradê com as duas cores que você quiser, entre 10. No chat, aparece a primeira", "3 peças suas para sempre a cada 30 dias"] }
   ],
@@ -100,9 +103,10 @@ const LOJA = {
     ["Trocar missão do dia", "Não", "Não", "1 por dia", "1 por dia"],
     ["Baús na moradia", "2", "2", "3", "4"],
     ["Voar na cidade", "Não", "Não", "Não", "Sim"],
+    ["Voltar onde morreu (/back)", "Não", "5 por dia", "10 por dia", "15 por dia"],
     ["O que é igual para todos"],
     ["Corações e regras de luta", "Igual", "Igual", "Igual", "Igual"],
-    ["Casas (/home)", "2", "2", "2", "2"],
+    ["Homes (/home)", "2", "2", "2", "2"],
     ["Preço e regras da moradia", "Igual", "Igual", "Igual", "Igual"],
     ["Vagas no clã", "4 a 8", "4 a 8", "4 a 8", "4 a 8"],
     ["XP, níveis e prêmios da Jornada", "Igual", "Igual", "Igual", "Igual"],
