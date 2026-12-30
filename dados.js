@@ -5,7 +5,7 @@
    As figuras animadas de cada peça ficam em pecas.js, pelo mesmo id. */
 const LOJA = {
   vendaAberta: false,
-  checkout: "",
+  checkout: "https://muvuca-checkout.muvucamc.workers.dev/checkout",
   vips: [
     { id: "nobre", nome: "Nobre", arte: "vip-nobre.webp", frase: "O primeiro título. Seu nome já entra na corte.",
       preco: { 30: 14.90, 90: 37.90 }, cores: "lisa", guarda: 1,
