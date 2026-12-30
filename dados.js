@@ -4,7 +4,7 @@
    Quando a venda abrir: vendaAberta: true. checkout: endereço do worker, terminado em /checkout. Vazio, só vende no jogo.
    As figuras animadas de cada peça ficam em pecas.js, pelo mesmo id. */
 const LOJA = {
-  vendaAberta: false,
+  vendaAberta: true,
   checkout: "https://muvuca-checkout.muvucamc.workers.dev/checkout",
   vips: [
     { id: "nobre", nome: "Nobre", arte: "vip-nobre.webp", frase: "O primeiro título. Seu nome já entra na corte.",
