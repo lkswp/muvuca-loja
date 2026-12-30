@@ -212,12 +212,12 @@ footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;fon
 </div></section>
 
 <section class="faixa" id="comprar">
- <div class="abre"><h2>Como vai funcionar</h2><p>Quando as vendas abrirem, dá para comprar aqui ou dentro do jogo.</p></div>
+ <div class="abre"><h2>Como comprar</h2><p>Escolha o título, confira o nick e pague pelo Mercado Pago.</p></div>
  <div class="compra">
   <ol class="passos">
    <li><strong>Entre no servidor uma vez</strong>Assim você confirma o nick certo. Se comprar antes, o VIP espera sua primeira entrada no Lifesteal, e os dias só contam a partir dela.</li>
    <li><strong>Escolha o título e confira o nick</strong>O preço que aparece é o preço final.</li>
-   <li><strong>Pague com Pix ou cartão</strong>O pagamento é na página do Mercado Pago. A Muvuca não vê os dados do seu cartão. No jogo, use /vip e pague por Pix.</li>
+   <li><strong>Pague com Pix ou cartão</strong>O pagamento é na página do Mercado Pago. A Muvuca não vê os dados do seu cartão.</li>
    <li><strong>Receba no jogo</strong>O VIP entra sozinho quando o pagamento é aprovado. Suas compras ficam em /vip.</li>
   </ol>
   <form class="pedido" id="pedido">
@@ -241,8 +241,8 @@ footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;fon
  <p>Ficou com dúvida? <a href="https://discord.gg/D8ecHguDNp">Fale com a gente no Discord</a>. Dúvidas sobre pagamento e pedidos de reembolso também são por lá. O nome do responsável, o e-mail de contato, os termos de compra e a política de privacidade ainda serão publicados aqui.</p>
  <p>Muvuca MC não é um produto oficial do Minecraft. Não é aprovado pela Mojang ou pela Microsoft, nem associado a elas.</p>
 </footer>
-<script src="dados.js"></script>
-<script src="pecas.js"></script>
+<script src="dados.js?v=0882da18"></script>
+<script src="pecas.js?v=a4358568"></script>
 <script>
 {
 const $ = i => document.getElementById(i), V = LOJA.vips, reais = n => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -312,7 +312,7 @@ function pinta() {
   frases(); $("v-" + est.vip).checked = true;
   $("pdias").textContent = est.dias + " dias"; $("ptotal").textContent = reais(v.preco[est.dias]);
   $("aviso").hidden = LOJA.vendaAberta;
-  $("pnota").textContent = !LOJA.vendaAberta ? "Nada é cobrado, enviado ou guardado aqui por enquanto." : LOJA.checkout ? "Você vai para a página do Mercado Pago. Prefere pagar no jogo? Use /vip." : "Cole o comando no chat do jogo e pague o Pix por lá.";
+  $("pnota").textContent = !LOJA.vendaAberta ? "Nada é cobrado, enviado ou guardado aqui por enquanto." : LOJA.checkout ? "Você vai para a página do Mercado Pago." : "Cole o comando no chat do jogo e pague o Pix por lá.";
   if (!indo) { $("pagar").disabled = !LOJA.vendaAberta; $("pagar").textContent = !LOJA.vendaAberta ? "As vendas ainda não abriram" : LOJA.checkout ? "Pagar com Mercado Pago" : "Copiar /vip"; }
 }
 const limpa = t => t.replace(/[^A-Za-z0-9_.]/g, "").replace(/(?!^)\./g, "");
@@ -333,7 +333,7 @@ $("pedido").addEventListener("submit", e => { e.preventDefault(); if (!LOJA.vend
   erro(""); indo = true; $("pagar").disabled = true; $("pagar").textContent = "Abrindo o Mercado Pago";
   fetch(LOJA.checkout, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ nick: est.nick, vip: est.vip, dias: est.dias }) })
     .then(r => r.json()).then(j => { if (/^https:\/\/([\w-]+\.)*mercadopago\.com(\.br)?\//.test(j.url)) ir(j.url); else throw j; })
-    .catch(j => { indo = false; pinta(); erro(j?.erro === "fechada" ? "As vendas estão fechadas agora. Nada foi cobrado." : j?.erro === "calma" ? "Muitas tentativas. Espere um minuto. Nada foi cobrado." : "Não consegui abrir o pagamento. Nada foi cobrado. Tente de novo ou use /vip no jogo."); }); });
+    .catch(j => { indo = false; pinta(); erro(j?.erro === "fechada" ? "As vendas estão fechadas agora. Nada foi cobrado." : j?.erro === "calma" ? "Muitas tentativas. Espere um minuto. Nada foi cobrado." : "Não consegui abrir o pagamento. Nada foi cobrado. Tente de novo ou fale com a gente no Discord."); }); });
 est.dias = +document.querySelector("[name=dias]:checked").value; est.nick = limpa($("nick").value || new URLSearchParams(location.search).get("nick") || "").slice(0, 17); $("nick").value = $("nick2").value = est.nick;
 const volta = { ok: "Pagamento recebido pelo Mercado Pago. O VIP chega no jogo em alguns minutos. Confira em /vip.", pendente: "O pagamento ainda não foi confirmado. Se você já pagou, o VIP chega sozinho quando ele for aprovado.", erro: "O pagamento não foi concluído. Você pode tentar de novo." }[new URLSearchParams(location.search).get("compra")];
 if (volta) { $("volta").textContent = volta; $("volta").hidden = false; } abrir("nobre"); pinta();

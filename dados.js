@@ -129,7 +129,7 @@ const LOJA = {
     ["Virou a temporada. Perco meu VIP?", "Não. Os dias que faltam e as peças guardadas continuam com você."],
     ["A cobrança se repete todo mês?", "Não. Você paga uma vez e o VIP vale 30 ou 90 dias. Se quiser continuar, compra de novo, e os dias se somam."],
     ["E se eu comprar um VIP maior no meio?", "O maior passa a valer na hora. Os dias do menor ficam pausados e voltam a contar quando o maior acabar."],
-    ["Como eu compro?", "De dois jeitos. No jogo, digite /vip, escolha o título e pague com Pix, pelo QR Code, ou com cartão, na página do Mercado Pago. Aqui no site, escreva seu nick e pague com Pix ou cartão na página do Mercado Pago."],
+    ["Como eu compro?", "Aqui no site: escolha o título, escreva seu nick e pague com Pix ou cartão na página do Mercado Pago. A compra dentro do jogo, em /vip, abre depois."],
     ["Errei o nick no site. E agora?", "Abra um ticket no Discord com o número do pagamento. Se ninguém entrou com aquele nick ainda, o VIP fica esperando e a equipe consegue corrigir."],
     ["Me arrependi. E agora?", "Você tem 7 dias para desistir e receber o dinheiro de volta. O VIP sai da conta, e ninguém é banido por pedir reembolso."],
     ["Tenho menos de 18 anos. Posso comprar?", "Quem compra é o seu responsável. Mostre esta página para ele e peça para fazer o pagamento."]
