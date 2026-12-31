@@ -85,7 +85,7 @@ input[type=text]{width:min(300px,100%);height:52px;border:3px solid var(--noite)
 .rg h3{margin:0;font:inherit;text-transform:inherit}.rg p{font:500 17px/1.5 Rubik,sans-serif;text-transform:none;color:#CFC3DB;margin-top:8px}.eb{display:inline-block;margin-top:12px;font-style:normal;font-weight:800;font-size:15px;background:var(--amarelo);color:var(--noite);padding:3px 10px;border-radius:3px}
 .tem .eb2{margin-top:12px;border-top:1px solid var(--linha);padding-top:14px}.eb2 .lk{font-weight:600;color:var(--fraco);margin:0 14px 4px 0;text-decoration-thickness:1px}
 .pe .fala.it b{font-size:21px;font-weight:800;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}.pe .fala.it{gap:8px}.pe .nk{color:#fff}
-.va{grid-column:span 2;background:#fff;color:var(--noite);border-radius:6px;border-top:8px solid var(--c);padding:18px 20px 22px}.va h4{margin:0;font-size:18px;font-weight:800}.va strong{display:block;font-size:34px;font-weight:900;line-height:1.25;margin:6px 0 0}.va small{font-size:15px;font-weight:600;color:var(--fraco)}.pe+.rg,.va+.rg{margin-top:26px}.va p{font-size:16px;margin-top:10px}
+.va{grid-column:span 3;background:#fff;color:var(--noite);border-radius:6px;border-top:8px solid var(--c);padding:18px 20px 22px}.va h4{margin:0;font-size:18px;font-weight:800}.va strong{display:block;font-size:34px;font-weight:900;line-height:1.25;margin:6px 0 0}.va small{font-size:15px;font-weight:600;color:var(--fraco)}.pe+.rg,.va+.rg{margin-top:26px}.va p{font-size:16px;margin-top:10px}
 .pe canvas,.pe .toca{display:block;width:100%;height:290px;background:linear-gradient(#2F6F8F 0 84%,#4FBF57 84% 88%,#7A5236 88%)}
 .pe.lg .toca,.pe .fala{height:190px;background:#17131F;display:grid;place-items:center;align-content:center;gap:14px;padding:18px}
 .pe .fala{justify-items:start;font-weight:600;font-size:16.5px;line-height:1.5}.pe .fala b{color:#fff}.pe .fala span{color:#B9ADC6}.pe .fala i{font-style:normal;color:#FF5A6A}
@@ -168,7 +168,7 @@ footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;fon
 <main>
 <section class="heroi" id="inicio"><div>
  <h1>Vira majestade</h1>
- <p>Título no nick, 15 cosméticos e mais conforto no jogo. Na luta, todo mundo é igual.</p>
+ <p>Título no nick, 21 cosméticos e mais conforto no jogo. Na luta, todo mundo é igual.</p>
  <a class="bt" href="#vips">Ver os títulos</a>
 </div>
 <picture><source media="(max-width:620px)" srcset="trio-celular.webp"><img src="trio.webp" width="1800" height="1117" alt="Trio elétrico de blocos com caixas de som, a galera da Muvuca dançando em cima e em volta"></picture>
@@ -185,7 +185,7 @@ footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;fon
 </section>
 
 <section class="faixa mostra" id="pecas">
- <div class="abre"><h2>Veja tudo o que vem</h2><p>São 5 cosméticos em cada título, mais as vantagens leves. O maior leva também tudo dos menores. Aqui é uma demonstração: no jogo, o desenho é feito com partículas e blocos do Minecraft.</p></div>
+ <div class="abre"><h2>Veja tudo o que vem</h2><p>São 7 cosméticos em cada título, mais as vantagens leves e as regalias. O maior leva também tudo dos menores. Aqui é uma demonstração: no jogo, o desenho é feito com partículas e blocos do Minecraft.</p></div>
  <div class="abas" role="tablist" aria-label="Título" id="abas"></div>
  <div class="palco" id="palco" role="tabpanel"></div>
 </section>
@@ -243,7 +243,7 @@ footer{background:var(--noite);color:#D8CDE6;padding:44px max(5vw,18px) 52px;fon
  <p>Ficou com dúvida? <a href="https://discord.gg/D8ecHguDNp">Fale com a gente no Discord</a>. Dúvidas sobre pagamento e pedidos de reembolso também são por lá. O nome do responsável, o e-mail de contato, os termos de compra e a política de privacidade ainda serão publicados aqui.</p>
  <p>Muvuca MC não é um produto oficial do Minecraft. Não é aprovado pela Mojang ou pela Microsoft, nem associado a elas.</p>
 </footer>
-<script src="dados.js?v=5abd469e"></script>
+<script src="dados.js?v=5cd7377c"></script>
 <script src="pecas.js?v=a4358568"></script>
 <script>
 {
@@ -258,11 +258,11 @@ $("lista").innerHTML = V.map(v => `<article class="vip ${v.id}" aria-labelledby=
  <div class="titulo"><h3 class="nome" id="n-${v.id}">${v.nome}</h3><p>${v.frase}</p></div>
  <div class="chat"><b>${v.nome.toUpperCase()}</b> <span class="nick"></span><small>Na lista de jogadores</small>${v.cores === "lisa" ? tons(v.id, LOJA.lisas, 0) : v.cores === "degrade" ? tons(v.id, LOJA.degrades, 0) : tons(v.id, LOJA.livres, 0)}<small>${v.cores === "duas" ? "Toque em duas cores" : "Toque para trocar"}</small></div>
  <p class="preco"><strong data-preco="${v.id}"></strong><span data-por="${v.id}"></span></p>
- <ul class="tem">${v.antes ? `<li class="antes">${v.antes}</li>` : ""}<li class="gr ex"><strong>Vantagens leves no jogo:</strong><dl>${v.extras.map(([n, g]) => `<div><dt>${n}</dt><dd>${g}</dd></div>`).join("")}</dl></li><li class="gr"><strong>5 cosméticos. Toque para ver:</strong><div>${v.pecas.filter(p => !LOJA.breve.includes(p[0])).map(([tp, id, n]) => `<button class="ver" type="button" data-ver="${v.id}" data-peca="${id}"><b>${n}</b><span>${LOJA.curtos[tp]}</span></button>`).join("")}</div></li>${v.tem.map(t => `<li>${t}</li>`).join("")}<li class="gr eb2"><strong>Em breve, ainda não vem:</strong>${[...v.pecas.filter(p => LOJA.breve.includes(p[0])), ...v.regalias].map(p => `<button class="lk" type="button" data-ver="${v.id}" data-peca="${p[1]}">${p[2]}</button>`).join("")}</li></ul>
+ <ul class="tem">${v.antes ? `<li class="antes">${v.antes}</li>` : ""}<li class="gr ex"><strong>Vantagens leves no jogo:</strong><dl>${v.extras.map(([n, g]) => `<div><dt>${n}</dt><dd>${g}</dd></div>`).join("")}</dl></li><li class="gr"><strong>${v.pecas.length} cosméticos. Toque para ver:</strong><div>${v.pecas.map(([tp, id, n]) => `<button class="ver" type="button" data-ver="${v.id}" data-peca="${id}"><b>${n}</b><span>${LOJA.curtos[tp]}</span></button>`).join("")}</div></li>${v.tem.map(t => `<li>${t}</li>`).join("")}${[["Regalias. Toque para ver:", v.regalias.filter(p => !LOJA.breve.includes(p[1]))], ["Em breve, ainda não vem:", v.regalias.filter(p => LOJA.breve.includes(p[1]))]].filter(g => g[1].length).map(([n, l]) => `<li class="gr eb2"><strong>${n}</strong>${l.map(p => `<button class="lk" type="button" data-ver="${v.id}" data-peca="${p[1]}">${p[2]}</button>`).join("")}</li>`).join("")}</ul>
  <button class="bt" type="button" data-vai="${v.id}">Quero ser ${v.nome}</button></article>`).join("");
 
 const pecas = (n, p) => `<i role="img" aria-label="${n} ${n === 1 ? "peça" : "peças"}">` + `<u style="--p:${p}"></u>`.repeat(n) + "</i>";
-$("meses").innerHTML = "<b></b><span>30 dias</span><span>60 dias</span><span>90 dias</span>" + V.map((v, i) => `<b>${v.nome}</b>` + [1, 2, 3].map(n => pecas(n * v.guarda, ["#7FB0FF", "#C59BFF", "#FF8FC2"][i])).join("")).join("") + "<p>Peças que já são suas. São 5 para escolher no Nobre, 10 na Alteza e 15 na Majestade.</p>";
+$("meses").innerHTML = "<b></b><span>30 dias</span><span>60 dias</span><span>90 dias</span>" + V.map((v, i) => `<b>${v.nome}</b>` + [1, 2, 3].map(n => pecas(n * v.guarda, ["#7FB0FF", "#C59BFF", "#FF8FC2"][i])).join("")).join("") + "<p>Peças que já são suas. São 7 para escolher no Nobre, 14 na Alteza e 21 na Majestade.</p>";
 $("tabela").innerHTML = LOJA.comparar.map(l => l.length === 1 ? `<tr class="g"><th colspan="5" scope="colgroup">${l[0]}</th></tr>` : `<tr><th scope="row">${l[0]}</th>` + l.slice(1).map(c => `<td class="${/^(Não|0)$/.test(c) ? "x" : c === l[1] ? "" : "v"}">${c}</td>`).join("") + "</tr>").join("");
 $("perguntas").innerHTML = LOJA.duvidas.map(([p, r]) => `<details><summary>${p}</summary><p>${r}</p></details>`).join("");
 $("escolhe").innerHTML = V.map(v => `<label><input type="radio" name="vip" id="v-${v.id}" value="${v.id}">${v.nome}<b data-preco="${v.id}"></b></label>`).join("");
@@ -282,10 +282,10 @@ function abrir(id) {
     const cena = tp === "som" ? `<div class="toca"><div class="barras" aria-hidden="true">${"<i></i>".repeat(13)}</div><button class="bt" type="button" data-som="${k}">Ouvir ${n}</button></div>`
       : tp === "frase" ? `<div class="fala" data-frase="${x}"></div>` : `<canvas data-fig="${k}" role="img" aria-label="${x}"></canvas>`;
     const sobre = tp === "som" ? x + " Som aproximado: no jogo, são os do Minecraft." : tp === "frase" ? "O que aparece no chat de todos quando você vence." : x;
-    return `<article class="pe ${v.id} ${tp === "som" || tp === "frase" ? "lg" : tp === "aura" || tp === "viagem" ? "md" : ""}" id="peca-${k}">${cena}<div><small>${LOJA.tipos[tp]}</small><h3>${n}</h3><p>${sobre}</p>${LOJA.breve.includes(tp) ? selo : ""}</div></article>`;
+    return `<article class="pe ${v.id} ${tp === "som" || tp === "frase" ? "lg" : tp === "aura" || tp === "viagem" ? "md" : ""}" id="peca-${k}">${cena}<div><small>${LOJA.tipos[tp]}</small><h3>${n}</h3><p>${sobre}</p></div></article>`;
   };
-  const regalias = v.regalias.map(([tp, k, n, x, y]) => `<article class="pe md ${tp === "cena" ? "" : "lg"} ${v.id}" id="peca-${k}">${tp === "cena" ? `<canvas data-fig="${k}" role="img" aria-label="${x}"></canvas>` : tp === "fala" ? `<div class="fala" data-frase="${y}" ${k === "arauto" ? "data-sem" : ""}></div>` : tp === "item" ? `<div class="fala it">${["Faca de Pão", "Quebra-Galho", "Não Mexe"].map((q, i) => { const c = Object.values(LOJA[y])[i * 2]; return `<b style="--g:${grad(Array.isArray(c) ? c : [c, c])}">${q}</b>`; }).join("")}</div>` : `<div class="fala it">${["", " II", " VI"].map((q, i) => `<div><b style="--g:${grad(["#7FB0FF", "#7FB0FF"])}">NOBRE${q}</b> <span class="nk"></span> <span>${["no 1º mês", "com 2 meses", "com 6 meses"][i]}</span></div>`).join("")}</div>`}<div><h3>${n}</h3><p>${x}</p>${selo}${k === "bandeira" ? `<button class="bt" type="button" data-pano>Ver outro estandarte</button>` : ""}</div></article>`).join("");
-  $("palco").innerHTML = v.pecas.filter(p => !LOJA.breve.includes(p[0])).map(cartao).join("") + `<h3 class="rg" id="vant">Vantagens leves</h3>` + v.extras.map(([n, g, sem, x]) => `<article class="va ${v.id}"><h4>${n}</h4><strong>${g}</strong><small>${sem}</small><p>${x}</p></article>`).join("") + `<div class="rg"><h3>Em breve</h3><p>Isto ainda não existe no jogo. Compre pelo que já vem acima.</p></div>` + v.pecas.filter(p => LOJA.breve.includes(p[0])).map(cartao).join("") + regalias;
+  const regalias = v.regalias.map(([tp, k, n, x, y]) => `<article class="pe md ${tp === "cena" ? "" : "lg"} ${v.id}" id="peca-${k}">${tp === "cena" ? `<canvas data-fig="${k}" role="img" aria-label="${x}"></canvas>` : tp === "fala" ? `<div class="fala" data-frase="${y}" ${k === "arauto" ? "data-sem" : ""}></div>` : tp === "item" ? `<div class="fala it">${["Faca de Pão", "Quebra-Galho", "Não Mexe"].map((q, i) => { const c = Object.values(LOJA[y])[i * 2]; return `<b style="--g:${grad(Array.isArray(c) ? c : [c, c])}">${q}</b>`; }).join("")}</div>` : `<div class="fala it">${["", " II", " VI"].map((q, i) => `<div><b style="--g:${grad(["#7FB0FF", "#7FB0FF"])}">NOBRE${q}</b> <span class="nk"></span> <span>${["no 1º mês", "com 2 meses", "com 6 meses"][i]}</span></div>`).join("")}</div>`}<div><h3>${n}</h3><p>${x}</p>${LOJA.breve.includes(k) ? selo : ""}${k === "bandeira" ? `<button class="bt" type="button" data-pano>Ver outro estandarte</button>` : ""}</div></article>`).join("");
+  $("palco").innerHTML = v.pecas.map(cartao).join("") + `<h3 class="rg" id="vant">Vantagens leves</h3>` + v.extras.map(([n, g, sem, x]) => `<article class="va ${v.id}"><h4>${n}</h4><strong>${g}</strong><small>${sem}</small><p>${x}</p></article>`).join("") + `<h3 class="rg">Regalias</h3>` + regalias;
   $("palco").querySelectorAll("canvas").forEach(c => { palcos.set(c, PECAS.liga(c, c.dataset.fig, PECAS.FIGURAS[c.dataset.fig].tipo === "abate" ? RIVAL : EU, RIVAL)); olho.observe(c); });
   frases();
 }
